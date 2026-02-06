@@ -65,8 +65,12 @@ mod updater;
 mod ui_cm_interface;
 mod ui_interface;
 mod ui_session_interface;
-
 mod hbbs_http;
+
+pub mod connection_monitor;
+pub mod session_recorder;
+pub mod connection_history;
+pub mod network_diagnostics;
 
 #[cfg(any(target_os = "windows", target_os = "linux", target_os = "macos"))]
 pub mod clipboard_file;
